@@ -1,0 +1,12 @@
+{
+  "name": "study-base-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "研学教育基地建设方案项目资料与生成脚本",
+  "scripts": {
+    "build:ppt": "node build_reordered_deck.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
